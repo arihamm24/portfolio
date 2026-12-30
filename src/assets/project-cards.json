@@ -54,5 +54,26 @@
         "role":"UX Designer/Researcher",
         "link": "https://www.figma.com/proto/VOU6xWyfDrqTPlKO3LeCH0/Potluck-Figma-Mock?node-id=0-1&p=f&viewport=2741%2C-426%2C0.22&t=HRTfcUDFD23doklY-0&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=2398%3A890",
         "category":["Interaction", "Community"]
+    }, {
+        "id":"black-gt-idoc",
+        "title":"IDOC TITLE HERE",
+        "tagline":"A hypertext interactive documentary about the experiences of Black Georgia Tech Students from 1961-1990",
+        "image":"",
+        "summary":" is a web-based interactive documentary designed and developed as the creative component of my research-through-design senior thesis proposing a Black feminist framework to interactive documentary design",
+        "demo":"",
+        "team":[["Ari Hammond","Lead Designer and Principal Investigator"],["Dr. Andre Brock", "Supervising Professor"]],
+        "role":"Lead Designer and Principal Investigator",
+        "link":"",
+        "category":["Research", "Interaction","Systems","Community"]
+    },{
+        "id":"birave",
+        "title":"BIRAVE EXPANDED ACRONYM HERE",
+        "tagline":"",
+        "image":"",
+        "summary": " is a",
+        "demo":"",
+        "team":[[]],
+        "link":"",
+        "category":["Research", "Interaction","Community"]
     }
 ]
